@@ -127,12 +127,16 @@
     {
      "id": "lisaa-graphisme-05",
      "titre": "Graphiste : métier, formation et salaire",
-     "intervenant": "Vanessa Farnot"
+     "intervenant": "Vanessa Farnot",
+     "duree": "4 min 03",
+     "drive": "1Je_lZA_NnFlJRoLLIizg8nppOo011yOP"
     },
     {
      "id": "lisaa-graphisme-06",
      "titre": "UI/UX designer : métier, formation et salaire",
-     "intervenant": "Vanessa Farnot"
+     "intervenant": "Vanessa Farnot",
+     "duree": "3 min 04",
+     "drive": "1OvgH0wZMxrC26h_h-fbr_sbSbkacZzsN"
     },
     {
      "id": "lisaa-graphisme-07",
@@ -140,6 +144,11 @@
      "intervenant": "Amandine Arnoux",
      "duree": "4 min 19",
      "drive": "1_YCEabxttXYVNMWca5CGFfrjyzt3O2uV"
+    },
+    {
+     "id": "lisaa-graphisme-07b",
+     "titre": "Directeur artistique : métier, formation et salaire",
+     "intervenant": "Vanessa Farnot"
     },
     {
      "id": "lisaa-graphisme-09",
