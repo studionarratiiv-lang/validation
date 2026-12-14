@@ -1,0 +1,104 @@
+{
+ "serie": "nicolas-vilas",
+ "etiquette": "Portrait · parrain de la promo journalisme",
+ "titre": "Nicolas Vilas",
+ "accent": "De l'IICP à L'Équipe du Soir",
+ "intro": "Interview tournée le 14 décembre 2026 chez Narratiiv. Trois vidéos (YouTube, Reel Instagram, LinkedIn) et l'article du site à valider. Laisse ton avis sous chaque contenu : rien n'est publié sans ta validation.",
+ "sousVideos": "Étalonnage « ambiance Ludoc » depuis le S-Log3, son caméra, habillage à la nouvelle charte.",
+ "sousArticle": "Article questions-réponses pour narratiiv.school, à mettre en ligne avec la vidéo YouTube en tête.",
+ "videos": [
+  {
+   "id": "narratiiv-nicolas-vilas-youtube",
+   "canal": "YouTube",
+   "ratio": "16:9",
+   "duree": "2 min 43",
+   "titre": "Nicolas Vilas",
+   "accent": "De l'IICP à L'Équipe du Soir",
+   "description": "Accroche, jingle titre, 8 questions avec cartons et repères (IICP, RMC, NOVO19, parrainage), photo et citation plein écran, carton de fin.",
+   "version": "V2",
+   "src": "media/NarratiivNicolasVilas_YouTube_V2.mp4",
+   "poster": "media/poster_youtube.jpg"
+  },
+  {
+   "id": "narratiiv-nicolas-vilas-reel",
+   "canal": "Instagram Reel",
+   "ratio": "9:16",
+   "duree": "52 s",
+   "titre": "Questions Flash",
+   "accent": "avec Nicolas Vilas",
+   "description": "Six questions flash : radio ou télé, Ligue 1 ou Premier League, son joueur portugais, son plus beau match, son média, un mot pour la promo.",
+   "version": "V2",
+   "src": "media/NarratiivNicolasVilas_Reel_QuestionsFlash_V2.mp4",
+   "poster": "media/poster_reel.jpg"
+  },
+  {
+   "id": "narratiiv-nicolas-vilas-linkedin",
+   "canal": "LinkedIn",
+   "ratio": "4:5",
+   "duree": "33 s",
+   "titre": "Pourquoi parrainer cette promo ?",
+   "accent": "et le conseil que personne ne lui a donné",
+   "description": "Accroche sur la bienveillance, le parrainage (mention de Jean-Luc Letouzé) et le conseil aux étudiants.",
+   "version": "V2",
+   "src": "media/NarratiivNicolasVilas_LinkedIn_V2.mp4",
+   "poster": "media/poster_linkedin.jpg"
+  }
+ ],
+ "article": {
+  "id": "narratiiv-nicolas-vilas-article",
+  "titre": "Nicolas Vilas, parrain de la promo journalisme",
+  "accent": "« Sois bienveillant »",
+  "chapeau": "Ancien étudiant de l'IICP, devenu Narratiiv, Nicolas Vilas a passé quinze ans à RMC avant de rejoindre L'Équipe du Soir et NOVO19. Le journaliste sportif parraine cette année la promotion journalisme de l'école. Il revient sur ses débuts, ses choix et ce qu'il veut transmettre aux étudiantes et aux étudiants.",
+  "qr": [
+   {
+    "q": "Quel étudiant étais-tu à l'IICP ?",
+    "r": "« J'étais vraiment un bon élève quand j'étais à l'IICP, l'ancêtre de Narratiiv. J'étais hyper motivé : il fallait que je me paye mes études. Mes parents m'ont soutenu, mais il fallait travailler. Quand tu dois payer, forcément, c'est une motivation supplémentaire. Et surtout quand l'objectif, c'est d'atteindre ton rêve : tu te donnes à fond. »"
+   },
+   {
+    "q": "Ta première vraie chance dans le métier ?",
+    "r": "« Je pense que ce sont les premiers stages. À l'époque, ils n'étaient pas rémunérés, donc c'était vraiment compliqué. Mes premières piges, je les ai faites à travers la lusophonie, la langue portugaise. L'étape difficile, c'était d'oser aller vers les gens et de leur demander s'il y avait des opportunités ou des besoins à ce moment-là. »"
+   },
+   {
+    "q": "Spécialiste du foot portugais : une porte ou une étiquette ?",
+    "r": "« Un peu des deux. On a parfois tendance à me cantonner à cet aspect très lusophone, et j'en ai beaucoup joué aussi. Mais c'est ce qui m'a permis d'atteindre des médias plus importants : CFI, du groupe TV5Monde, où je commentais en langue portugaise, puis RMC, où je suis arrivé d'abord en tant que spécialiste, entre guillemets, du football portugais. »"
+   },
+   {
+    "q": "Quitter RMC après quinze ans ?",
+    "r": "« C'est une histoire de cycle. Au-delà de quitter une émission phare, c'est quitter un style de vie et un confort de vie, un CDI, ce qui se fait rare dans ce métier, pour rebasculer dans le monde de la pige. J'avais besoin de me challenger, il y avait peut-être une forme d'usure. Aujourd'hui, je n'ai aucun regret, alors que je n'ai aucune idée de ce que je vais faire dans six mois. »"
+   },
+   {
+    "q": "Et si tu parlais d'autre chose que de foot ?",
+    "r": "« Quand j'ai eu la chance d'aller sur NOVO19, c'était justement pour parler d'autre chose que du foot. Ça a été une super aventure. J'ai fait ce métier par passion pour le football, et je me suis rendu compte que ce que j'aimais vraiment, c'était le journalisme. »"
+   },
+   {
+    "q": "Comment devient-on journaliste sportif aujourd'hui ?",
+    "r": "« Il n'y a pas de parcours type. Pour moi, ça a été un mélange de hasards, de rencontres, de travail et de sacrifices. Il y a une part de chance : faire la bonne rencontre au bon moment. Mais j'insiste : il faut une base journalistique, celle qu'une école comme Narratiiv peut t'apporter, les bons réflexes. On a beau parler de métier passion, si tu veux faire le taf, il faut des bases, données par des gens qui connaissent le métier. Après, c'est comme un entraîneur de foot : tu t'inspires des autres, puis tu crées ta propre façon de travailler. »"
+   },
+   {
+    "q": "Quelle qualité cherches-tu chez un jeune journaliste ?",
+    "r": "« La motivation, c'est primordial. Et l'humilité. Dans les médias, et je m'inclus dedans, on est tellement dans la prise de parole et l'opinion qu'on oublie le métier de base : vérifier les informations, sourcer, demander l'avis de gens légitimes. Avant de donner ton opinion, apprends à écouter celle des autres, et notamment celle de ceux qui ont vécu les choses. »"
+   },
+   {
+    "q": "La polyvalence est-elle devenue indispensable ?",
+    "r": "« Oui. La plupart des rédactions ont une vision à 360 degrés : radio, télé, digital. Ce n'est pas la même écriture, mais il faut aimer écrire. Et on ne sait pas dans quel média on travaillera demain : aujourd'hui en presse, demain en radio ou en télé, et la télé basculera peut-être vers un modèle plus digital, qui est encore une autre façon d'écrire. »"
+   },
+   {
+    "q": "L'IA va-t-elle remplacer les journalistes ?",
+    "r": "« Ce qui reste irremplaçable, c'est l'émotion. L'IA remplace déjà pas mal de choses, notamment à l'écrit, mais il faudra toujours une vérification humaine, parce qu'elle génère beaucoup d'erreurs. Vérifier, c'est un travail journalistique, on y revient. Réchauffer ta pizza dans ton four, ce n'est pas la même chose que d'aller au resto et d'avoir un serveur qui te la sert. On consomme peut-être de plus en plus de pizzas à la maison, mais de temps en temps, ça fait du bien d'aller au contact des gens. »"
+   },
+   {
+    "q": "Spectacle ou journalisme : où est la limite ?",
+    "r": "« C'est paradoxal : on n'a jamais eu autant d'accès à l'information, autant de médias, et finalement si peu de diversité dans les thèmes abordés. C'est à qui aura la plus grosse punchline. Quand j'étais gamin, j'allais au cirque, personne ne se faisait tuer dans l'arène, et pourtant on adorait ça. Maintenant, c'est l'arène du temps des Romains : du pain et des jeux. »"
+   },
+   {
+    "q": "Pourquoi parrainer cette promo ?",
+    "r": "« C'est un grand honneur que Jean-Luc Letouzé ait pensé à moi. Ça commence à dater, mais je suis passé par ici, donc c'est très spécial. Quand j'ai commencé à enseigner ici, je me suis rendu compte du bonheur et du plaisir que c'était de transmettre. »"
+   },
+   {
+    "q": "Le conseil que personne ne t'a donné ?",
+    "r": "« Sois bienveillant. Ne crois pas que tu arriveras là-haut en écrasant les autres. On peut y aller ensemble, et si tu veux y aller tout seul, vas-y, fraie-toi ton chemin. Mais de toute façon, tu n'y arriveras pas tout seul. »"
+   }
+  ],
+  "note": "Vidéo YouTube à intégrer en tête d'article. À confirmer avec Nicolas Vilas : année et filière à l'IICP, intitulé exact de sa fonction (« journaliste » à l'oral)."
+ }
+}
