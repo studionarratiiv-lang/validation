@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Narratiiv · Production de contenus vidéo pour les entreprises</title>
+<meta name="description" content="Le Studio Narratiiv tourne, monte et publie vos contenus vidéo : campagnes, films de marque, interviews, formats courts, événements, podcasts. Un tournage décliné dans tous les formats, 100 % à votre charte.">
+<meta property="og:title" content="Studio Narratiiv · Des contenus pensés pour être vus">
+<meta property="og:description" content="Campagnes, films de marque, interviews, formats courts : le Studio Narratiiv produit et publie vos contenus vidéo.">
+<meta property="og:image" content="medias/showreel-poster.jpg">
+<style>
+@font-face{font-family:"Elza";src:url(assets/Elza-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Elza";src:url(assets/Elza-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Scala Pro";src:url(assets/ScalaPro-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Scala Pro";src:url(assets/ScalaPro-BoldItalic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap}
+:root{
+  --noir:#262626; --nuit:#1c1c1c; --sable:#D8D2C9; --rouge:#AD0101; --jaune:#F0FF6F; --blanc:#FFFFFF;
+  --encre:rgba(38,38,38,.74); --trait:rgba(216,210,201,.18);
+  --serif:"Scala Pro", Georgia, serif;
+  --sans:"Elza", "Helvetica Neue", Arial, sans-serif;
+  --marge:clamp(20px,5vw,72px); --max:1280px;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--noir);color:var(--blanc);font-family:var(--sans);font-weight:600;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.cadre{max-width:var(--max);margin:0 auto;padding:0 var(--marge)}
+.surtitre{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+em{font-family:var(--serif);font-style:italic;font-weight:700}
+
+.btn{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:15px;padding:18px 30px;border:1px solid currentColor;transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-jaune{background:var(--jaune);color:var(--noir);border-color:var(--jaune)}
+.btn-trait:hover{background:var(--blanc);color:var(--noir)}
+.btn svg{width:14px;height:14px;fill:currentColor}
+.fleche{transition:transform .2s}.btn:hover .fleche{transform:translateX(4px)}
+
+header{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .3s}
+header.plein{background:rgba(28,28,28,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header .cadre{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{height:44px;width:auto}
+header nav{display:flex;align-items:center;gap:30px}
+header nav a.lien{font-weight:700;font-size:14px;color:var(--sable)}
+header nav a.lien:hover{color:var(--blanc)}
+header .btn{padding:12px 20px;font-size:14px}
+
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,28,28,.6) 0%,rgba(28,28,28,.1) 32%,rgba(28,28,28,.92) 100%)}
+.hero .cadre{position:relative;z-index:2;width:100%;padding-bottom:clamp(40px,7vh,84px)}
+.hero .surtitre{color:var(--jaune)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(48px,8vw,124px);line-height:.94;letter-spacing:-.015em;margin:18px 0 26px;max-width:10em}
+.hero p.intro{color:var(--sable);font-size:clamp(17px,1.6vw,21px);max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+
+.defile{background:var(--nuit);border-bottom:1px solid var(--trait);overflow:hidden;padding:22px 0}
+.defile .piste{display:flex;width:max-content;animation:defile 45s linear infinite}
+.defile span{font-family:var(--serif);font-weight:700;font-size:clamp(20px,2vw,26px);color:var(--sable);white-space:nowrap;padding-right:56px}
+.defile span::after{content:"";display:inline-block;width:6px;height:6px;background:var(--jaune);margin-left:56px;vertical-align:middle}
+@keyframes defile{to{transform:translateX(-50%)}}
+
+.promesses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--trait)}
+.promesse{padding:clamp(32px,4vw,52px) clamp(20px,3vw,40px) clamp(32px,4vw,52px) 0}
+.promesse+.promesse{padding-left:clamp(20px,3vw,40px);border-left:1px solid var(--trait)}
+.promesse b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(28px,3vw,42px);line-height:1.04}
+.promesse b em{color:var(--jaune)}
+.promesse p{color:var(--sable);margin-top:12px;font-size:15.5px;max-width:22em}
+
+section{padding:clamp(72px,9vw,128px) 0}
+.tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 60px;margin-bottom:clamp(36px,4vw,56px)}
+.tete>div{max-width:44em}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(40px,5.4vw,78px);line-height:1;letter-spacing:-.01em;margin-top:14px}
+.tete p{margin-top:18px;font-size:18px;color:var(--sable)}
+.sable{background:var(--sable);color:var(--noir)}
+.sable .surtitre{color:var(--rouge)}
+.sable .tete p{color:var(--encre)}
+
+#realisations .surtitre{color:var(--jaune)}
+.mosaique{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(220px,22vw,300px);gap:14px}
+.tuile{position:relative;overflow:hidden;background:#111;cursor:pointer;display:block;width:100%;height:100%}
+.tuile.grande{grid-column:span 2;grid-row:span 2}
+.tuile img,.tuile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.tuile video{opacity:0}
+.tuile.lit video{opacity:1}
+.tuile:hover img,.tuile:hover video{transform:scale(1.04)}
+.tuile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,20,0) 38%,rgba(20,20,20,.88));pointer-events:none}
+.tuile .info{position:absolute;left:22px;right:22px;bottom:20px;z-index:2;display:flex;flex-direction:column;gap:4px}
+.tuile .type{font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--jaune)}
+.tuile b{font-family:var(--serif);font-weight:700;font-size:clamp(21px,1.9vw,27px);line-height:1.1}
+.tuile.grande b{font-size:clamp(28px,3.2vw,46px)}
+.tuile i{font-style:normal;color:var(--sable);font-size:14.5px}
+.tuile .play{position:absolute;top:18px;right:18px;z-index:2;width:50px;height:50px;border-radius:50%;background:var(--blanc);display:grid;place-items:center;transition:transform .25s,background .25s}
+.tuile.grande .play{width:72px;height:72px}
+.tuile .play svg{width:18px;height:18px;margin-left:3px;fill:var(--noir)}
+.tuile:hover .play{transform:scale(1.1);background:var(--jaune)}
+.relance{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px;margin-top:clamp(40px,5vw,64px);padding:clamp(28px,3vw,40px);border:1px solid var(--trait)}
+.relance p{font-family:var(--serif);font-weight:700;font-size:clamp(24px,2.4vw,34px);line-height:1.1;max-width:18em}
+
+.offres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.offre{background:var(--blanc);padding:30px 26px 32px;display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s}
+.offre:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(38,38,38,.12)}
+.offre .n{font-family:var(--serif);font-style:italic;font-weight:700;font-size:40px;line-height:1;color:var(--rouge)}
+.offre h3{font-family:var(--serif);font-weight:700;font-size:clamp(23px,2vw,28px);line-height:1.1}
+.offre p{color:var(--encre);font-size:15.5px}
+.etapes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,5vw,60px);border-top:1px solid rgba(38,38,38,.22)}
+.etape{padding:24px 24px 0 0}
+.etape+.etape{padding-left:24px;border-left:1px solid rgba(38,38,38,.22)}
+.etape h4{font-weight:700;font-size:16px}
+.etape h4 span{color:var(--rouge);margin-right:8px}
+.etape p{color:var(--encre);font-size:15px;margin-top:6px}
+
+.contact .grille{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:start}
+.contact .surtitre{color:var(--jaune)}
+.contact h2{font-size:clamp(44px,5.8vw,84px)}
+.contact .texte p{color:var(--sable);font-size:18px;margin-top:22px;max-width:26em}
+.garanties{list-style:none;margin-top:30px;display:grid;gap:14px}
+.garanties li{padding-left:26px;position:relative;font-size:16.5px}
+.garanties li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--jaune)}
+.direct{margin-top:34px;font-size:15px;color:var(--sable)}
+.direct a{color:var(--blanc);font-weight:700;border-bottom:1px solid currentColor}
+.formulaire{background:var(--sable);color:var(--noir);padding:clamp(24px,3vw,40px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.formulaire .titre{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1.1;margin-bottom:4px}
+.formulaire .sous{color:var(--encre);font-size:15px;margin-bottom:10px}
+.formulaire iframe{width:100%;border:0;min-height:620px}
+
+footer{padding:40px 0 48px;color:var(--sable);font-size:14px;border-top:1px solid var(--trait)}
+footer .cadre{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer .logo{height:36px}
+
+.flottant{position:fixed;left:16px;right:16px;bottom:16px;z-index:40;display:none;justify-content:center;background:var(--jaune);color:var(--noir);font-weight:700;padding:16px;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:opacity .3s,transform .3s}
+.flottant.cache{opacity:0;transform:translateY(20px);pointer-events:none}
+
+.modale{position:fixed;inset:0;z-index:50;background:rgba(18,18,18,.95);display:none;align-items:center;justify-content:center;padding:4vw}
+.modale.ouverte{display:flex}
+.modale video{max-width:min(1400px,100%);max-height:86vh;width:auto;height:auto;background:#000}
+.modale iframe{width:min(1400px,100%);aspect-ratio:16/9;max-height:86vh;border:0;background:#000}
+.fermer{position:absolute;top:20px;right:24px;font-size:15px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sable)}
+
+@media (max-width:980px){
+  .offres{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact .grille{grid-template-columns:1fr}
+  header nav a.lien{display:none}
+}
+@media (max-width:720px){
+  .promesses,.etapes{grid-template-columns:1fr}
+  .promesse,.promesse+.promesse{padding:26px 0;border-left:0;border-top:1px solid var(--trait)}
+  .promesse:first-child{border-top:0}
+  .etape,.etape+.etape{padding:18px 0 0;border-left:0}
+  .mosaique{grid-template-columns:1fr;grid-auto-rows:260px}
+  .tuile.grande{grid-column:auto;grid-row:span 1;height:100%}
+  .offres{grid-template-columns:1fr}
+  header .btn{display:none}
+  .flottant{display:flex}
+}
+@media (prefers-reduced-motion:reduce){.hero video{display:none}.hero{background:url(medias/showreel-poster.jpg) center/cover}.defile .piste{animation:none}}
+</style>
+</head>
+<body>
+
+<header id="entete">
+  <div class="cadre">
+    <a href="#haut" aria-label="Studio Narratiiv"><img class="logo" src="assets/logo-narratiiv-studio-blanc.png" alt="Narratiiv Studio"></a>
+    <nav>
+      <a class="lien" href="#realisations">Réalisations</a>
+      <a class="lien" href="#services">Services</a>
+      <a class="btn btn-jaune" href="#contact">Demander un devis</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="haut">
+  <video src="medias/showreel-40s-muet.mp4" poster="medias/showreel-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+  <div class="cadre">
+    <span class="surtitre">Studio Narratiiv · Production vidéo · Paris</span>
+    <h1>Des contenus pensés pour être <em>vus.</em></h1>
+    <p class="intro">Campagnes, films de marque, interviews, formats courts, événements : nous écrivons, tournons, montons et publions vos vidéos, de la première idée jusqu'à vos réseaux.</p>
+    <div class="actions">
+      <a class="btn btn-jaune" href="#contact">Parler de votre projet <span class="fleche">→</span></a>
+      <button class="btn btn-trait" type="button" data-video="medias/showreel-40s.mp4"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg>Voir le showreel</button>
+    </div>
+  </div>
+</div>
+
+<div class="defile" aria-label="Ils nous font confiance">
+  <div class="piste" id="piste"></div>
+</div>
+
+<div class="cadre">
+  <div class="promesses">
+    <div class="promesse"><b>1 tournage décliné dans <em>tous</em> les formats.</b><p>YouTube, Reels, Shorts, LinkedIn : chaque tournage devient des vidéos prêtes pour chaque réseau.</p></div>
+    <div class="promesse"><b>Publication <em>instantanée</em> sur tous vos réseaux.</b><p>Titres, légendes et miniatures optimisés, mis en ligne dès votre validation.</p></div>
+    <div class="promesse"><b>100 % à <em>votre</em> charte.</b><p>Habillage, sous-titres, miniatures : vos contenus ressemblent à votre marque, jamais à un modèle.</p></div>
+  </div>
+</div>
+
+<section id="realisations">
+  <div class="cadre">
+    <div class="tete">
+      <div>
+        <span class="surtitre">Réalisations</span>
+        <h2>Marques, entreprises, écoles.</h2>
+        <p>Du tournage en Islande au bloc opératoire, de la campagne internationale à la série YouTube : quelques productions du Studio Narratiiv.</p>
+      </div>
+      <button class="btn btn-trait" type="button" data-video="medias/showreel-40s.mp4"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg>Le showreel</button>
+    </div>
+    <div class="mosaique" id="mosaique"></div>
+    <div class="relance">
+      <p>Votre marque mérite le même traitement.</p>
+      <a class="btn btn-jaune" href="#contact">Parler de votre projet <span class="fleche">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sable" id="services">
+  <div class="cadre">
+    <div class="tete">
+      <div>
+        <span class="surtitre">Services</span>
+        <h2>De l'idée à la publication.</h2>
+        <p>Un seul interlocuteur, des plateaux équipés et une production accélérée par l'IA : nos équipes consacrent leur temps à l'histoire, au rythme et à la qualité.</p>
+      </div>
+    </div>
+    <div class="offres">
+      <div class="offre"><span class="n">1</span><h3>Campagnes et films de marque</h3><p>Écriture, réalisation et production de films publicitaires, corporate et de séries de marque, en France comme à l'étranger.</p></div>
+      <div class="offre"><span class="n">2</span><h3>Interviews et témoignages</h3><p>Dirigeants, experts, clients, collaborateurs : des interviews rythmées qui font passer votre message en quelques minutes.</p></div>
+      <div class="offre"><span class="n">3</span><h3>Formats courts</h3><p>Reels, Shorts et vidéos LinkedIn avec une accroche forte, des sous-titres soignés et un habillage à votre image.</p></div>
+      <div class="offre"><span class="n">4</span><h3>Événements et podcasts</h3><p>Captation, aftermovie, photo, émissions récurrentes : sur place ou dans nos studios podcast et plateaux YouTube.</p></div>
+    </div>
+    <div class="etapes">
+      <div class="etape"><h4><span>01</span>Le brief</h4><p>Vos objectifs et vos canaux. Nous proposons formats, planning et budget.</p></div>
+      <div class="etape"><h4><span>02</span>Le tournage</h4><p>Dans nos studios ou chez vous, image et son professionnels.</p></div>
+      <div class="etape"><h4><span>03</span>Le montage</h4><p>Un montage serré à votre charte, décliné pour chaque réseau.</p></div>
+      <div class="etape"><h4><span>04</span>La publication</h4><p>Une page de validation dédiée, puis la mise en ligne sur vos réseaux.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="cadre grille">
+    <div class="texte">
+      <span class="surtitre">Contact</span>
+      <h2>Parlons de votre projet.</h2>
+      <p>Deux minutes pour nous décrire votre besoin. Nous revenons vers vous avec une proposition de format, de planning et de budget.</p>
+      <ul class="garanties">
+        <li>Un premier échange sans engagement</li>
+        <li>Une proposition chiffrée et détaillée</li>
+        <li>La visite de nos plateaux et studios sur demande</li>
+      </ul>
+      <p class="direct">Vous préférez écrire ? <a href="mailto:studio.narratiiv@gmail.com">studio.narratiiv@gmail.com</a></p>
+    </div>
+    <div class="formulaire">
+      <p class="titre">Votre projet en deux minutes</p>
+      <p class="sous">Les champs marqués d'une étoile sont obligatoires.</p>
+      <iframe data-tally-src="https://tally.so/embed/xVdLXy?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1&amp;source=page-studio" loading="lazy" height="900" title="Contact Studio Narratiiv"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="cadre">
+    <img class="logo" src="assets/logo-narratiiv-studio-blanc.png" alt="Narratiiv Studio">
+    <span>Studio Narratiiv · École Narratiiv, groupe Galileo Global Education · Paris</span>
+  </div>
+</footer>
+
+<a class="flottant" id="flottant" href="#contact">Demander un devis</a>
+
+<div class="modale" id="modale" role="dialog" aria-modal="true">
+  <button class="fermer" type="button" id="fermer">Fermer</button>
+  <video id="lecteur" controls playsinline></video>
+  <iframe id="vimeo" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Vidéo" hidden></iframe>
+</div>
+
+<script src="https://tally.so/widgets/embed.js" async onload="Tally.loadEmbeds()"></script>
+<script>
+{
+  const clients=["Icelandair","Alten","Galileo Global Education","Team Vitality","Kia","LISAA","TikTok","HETIC","Château de Chantilly","ESARC","Entalpic","Bulle","Iconozon"];
+  document.getElementById('piste').innerHTML=clients.concat(clients).map(c=>'<span>'+c+'</span>').join('');
+
+  // Réalisations du Studio. video = fichier local (aperçu muet au survol), vimeo = id Vimeo.
+  const travaux=[
+    {grande:1,img:"A_islande-plage.jpg",type:"Campagne internationale",titre:"Icelandair · Where Legends come to life",sous:"Film long, série en trois épisodes et making-of",vimeo:"1121245881"},
+    {img:"T02_clara-simon.jpg",pos:"center 15%",type:"Interview",titre:"Clara & Simon, Vilains Mômes",sous:"YouTube, Reel et carrousel",video:"V02_clara-simon-16x9.mp4"},
+    {img:"A_interview-corporate.jpg",type:"Deeptech · Corporate",titre:"Entalpic",sous:"Film de présentation",vimeo:"1073552854"},
+    {img:"T04_sasha.jpg",type:"Série YouTube",titre:"J'ai appris à streamer sur Twitch en cours",sous:"Vlog en épisodes",video:"V04_sasha-ep1-16x9.mp4"},
+    {img:"A_bloc-operatoire.jpg",type:"Documentaire · Santé",titre:"Patients sans réponse",sous:"Série documentaire",vimeo:"1104045788"},
+    {img:"T07_eduardo.jpg",pos:"center 20%",type:"Formats courts",titre:"Une interview, dix shorts",sous:"Speaker Corner avec L'Oréal France",video:"V07_eduardo-short.mp4"}
+  ];
+  const play='<span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>';
+  document.getElementById('mosaique').innerHTML=travaux.map(t=>
+    '<button type="button" class="tuile'+(t.grande?' grande':'')+'" '+(t.vimeo?'data-vimeo="'+t.vimeo+'"':'data-video="medias/'+t.video+'"')+' aria-label="Lire : '+t.titre.replace(/"/g,'')+'">'+
+    '<img src="medias/'+t.img+'" alt=""'+(t.pos?' style="object-position:'+t.pos+'"':'')+'>'+(t.video?'<video muted playsinline loop preload="none" data-src="medias/'+t.video+'"></video>':'')+play+
+    '<span class="info"><span class="type">'+t.type+'</span><b>'+t.titre+'</b><i>'+t.sous+'</i></span></button>').join('');
+
+  if(window.matchMedia('(hover:hover)').matches){
+    document.querySelectorAll('.tuile video').forEach(v=>{
+      const t=v.parentElement;
+      t.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.currentTime=8;v.play().then(()=>t.classList.add('lit')).catch(()=>{})});
+      t.addEventListener('mouseleave',()=>{v.pause();t.classList.remove('lit')});
+    });
+  }
+
+  const h=document.getElementById('entete'),fl=document.getElementById('flottant'),contact=document.getElementById('contact');
+  const surScroll=()=>{
+    h.classList.toggle('plein',window.scrollY>40);
+    fl.classList.toggle('cache',window.scrollY<300||contact.getBoundingClientRect().top<window.innerHeight);
+  };
+  window.addEventListener('scroll',surScroll,{passive:true});surScroll();
+
+  const m=document.getElementById('modale'),v=document.getElementById('lecteur'),vi=document.getElementById('vimeo');
+  const fermer=()=>{v.pause();v.removeAttribute('src');v.load();vi.removeAttribute('src');vi.hidden=true;v.hidden=false;m.classList.remove('ouverte')};
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-video],[data-vimeo]');
+    if(!b)return;
+    if(b.dataset.vimeo){v.hidden=true;vi.hidden=false;vi.src='https://player.vimeo.com/video/'+b.dataset.vimeo+'?autoplay=1&title=0&byline=0&portrait=0';}
+    else{vi.hidden=true;v.hidden=false;v.src=b.dataset.video;v.play().catch(()=>{});}
+    m.classList.add('ouverte');
+  });
+  document.getElementById('fermer').addEventListener('click',fermer);
+  m.addEventListener('click',e=>{if(e.target===m)fermer()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')fermer()});
+  setTimeout(()=>document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(i=>i.src=i.dataset.tallySrc),3000);
+}
+</script>
+</body>
+</html>
